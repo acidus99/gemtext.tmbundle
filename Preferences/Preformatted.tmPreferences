@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Preformatted Text</string>
+	<key>scope</key>
+	<string>text.gemtext markup.raw</string>
+	<key>settings</key>
+	<dict>
+		<key>spellChecking</key>
+		<false/>
+	</dict>
+	<key>uuid</key>
+	<string>6E95E1B0-25F8-4388-B974-422A96C6977C</string>
+</dict>
+</plist>

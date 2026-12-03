@@ -1,0 +1,24 @@
+# Gemtext in TextMate
+
+Edit this text, then open Bundles → Gemtext → Show Live Preview.
+The preview should update while you type, without saving.
+
+## Links
+=> gemini://gemi.dev/ gemi.dev
+=> https://geminiprotocol.net/docs/gemtext-specification.gmi Gemtext specification
+=> another-page.gmi A relative link
+
+## Lists and quotations
+* A list item
+* Another item
+> A quotation, rendered one line at a time.
+
+### Preformatted text
+``` A small constellation
+    *       .
+ .      *
+# This stays literal inside the fence.
+=> This is not a link inside the fence.
+```
+
+Gemtext has no inline emphasis: *asterisks*, _underscores_, and <tags> stay literal.

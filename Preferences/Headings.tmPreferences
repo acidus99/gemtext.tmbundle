@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Headings in Symbol List</string>
+	<key>scope</key>
+	<string>text.gemtext markup.heading</string>
+	<key>settings</key>
+	<dict>
+		<key>showInSymbolList</key>
+		<integer>1</integer>
+		<key>symbolTransformation</key>
+		<string>s/^#{1,3}[ \t]*//;</string>
+	</dict>
+	<key>uuid</key>
+	<string>80DF0F62-E2CF-4C8F-A72B-4A047939AB44</string>
+</dict>
+</plist>

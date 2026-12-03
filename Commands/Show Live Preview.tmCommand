@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Show Live Preview</string>
+	<key>scope</key>
+	<string>text.gemtext</string>
+	<key>input</key>
+	<string>document</string>
+	<key>inputFormat</key>
+	<string>text</string>
+	<key>outputFormat</key>
+	<string>html</string>
+	<key>outputLocation</key>
+	<string>newWindow</string>
+	<key>version</key>
+	<integer>2</integer>
+	<key>beforeRunningCommand</key>
+	<string>nop</string>
+	<key>keyEquivalent</key>
+	<string>^~@p</string>
+	<key>autoRefresh</key>
+	<array>
+		<string>DocumentChanged</string>
+	</array>
+	<key>disableJavaScriptAPI</key>
+	<true/>
+	<key>command</key>
+	<string>#!/bin/sh
+exec /usr/bin/ruby "$TM_BUNDLE_SUPPORT/preview.rb"
+</string>
+	<key>uuid</key>
+	<string>5123901C-ADB0-48E4-A097-86C1342C35E7</string>
+</dict>
+</plist>
